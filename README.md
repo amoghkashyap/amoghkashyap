@@ -60,14 +60,6 @@ I'm a passionate technologist with 6+ years of experience building scalable clou
 - 📧 Email: amogh.harishanand.kashyap@volkswagen.de
 - 📍 Location: Wolfsburg, Germany
 
-### 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amoghkashyap&show_icons=true&theme=vue-dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amoghkashyap&layout=compact&theme=vue-dark&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=amoghkashyap&theme=vue-dark&hide_border=true)
-
 ---
 
 💬 *Open to collaborations on cloud architecture, IoT projects, and ML operations. Feel free to reach out!*
