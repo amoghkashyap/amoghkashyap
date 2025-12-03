@@ -14,7 +14,10 @@ I'm a passionate technologist with 6+ years of experience building scalable clou
 ### 🛠️ Technical Expertise
 
 **Cloud & Infrastructure:**
-- AWS (Kinesis, Lambda, SQS, S3, Athena, CloudFormation, CDK)
+- AWS (Kinesis, Lambda, SQS, S3, Athena, ECS, ECR, EC2, Step Functions)
+- AWS Security (Secrets Manager, SSM, KMS, GuardDuty, Inspector)
+- AWS Networking (Route 53, VPC, CloudFront)
+- CloudFormation, AWS CDK, Auto Scaling
 - Docker, Kubernetes, CI/CD Pipelines
 - Infrastructure as Code (IaC)
 
